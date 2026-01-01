@@ -1,0 +1,3 @@
+vispy
+pyqt6
+numpy
